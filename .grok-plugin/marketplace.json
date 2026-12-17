@@ -505,6 +505,158 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "upapi",
+      "description": "Call a catalog of ready-to-use APIs through one upAPI account and key, without signing up for each upstream service.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "upapi"
+      },
+      "homepage": "https://upapi.io/docs/mcp",
+      "keywords": ["upapi", "upapi mcp"],
+      "domains": ["upapi.io", "app.upapi.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "uptimely",
+      "description": "Manage uptime monitors, incidents and status pages, and read check results, in Uptimely.",
+      "category": "monitoring",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "uptimely"
+      },
+      "homepage": "https://getuptimely.com/integrations",
+      "keywords": ["uptimely", "uptimely mcp"],
+      "domains": ["getuptimely.com", "app.getuptimely.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "notifly",
+      "description": "Manage notification workflows, subscribers and topics, and trigger delivery across email, SMS, push, chat and in-app channels with Notifly.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "notifly"
+      },
+      "homepage": "https://notifly.io/developers",
+      "keywords": ["notifly", "notifly mcp"],
+      "domains": ["notifly.io", "api.notifly.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "sendly",
+      "description": "Send transactional email, run campaigns, and manage contacts, lists and segments in Sendly.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "sendly"
+      },
+      "homepage": "https://docs.sendly.now/guides/mcp",
+      "keywords": ["sendly", "sendly mcp"],
+      "domains": ["sendly.now", "app.sendly.now"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "getitdone",
+      "description": "Create, update and track tasks and projects across your GetItDone team workspaces.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "getitdone"
+      },
+      "homepage": "https://nowgetitdone.com/docs/connecting-ai-assistants",
+      "keywords": ["getitdone", "getitdone mcp"],
+      "domains": ["nowgetitdone.com", "app.nowgetitdone.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "caly",
+      "description": "Find open meeting times, book, reschedule and cancel meetings, and read your event types, bookings and schedules in Caly.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "caly"
+      },
+      "homepage": "https://trycaly.com/docs/",
+      "keywords": ["caly", "caly mcp"],
+      "domains": ["trycaly.com", "mcp.trycaly.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "superbooks",
+      "description": "Work with your SuperBooks books: transactions and categories, invoices, customers, receipts, time tracking and financial reports.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "superbooks"
+      },
+      "homepage": "https://docs.superbooks.io/mcp",
+      "keywords": ["superbooks", "superbooks mcp"],
+      "domains": ["superbooks.io", "app.superbooks.io"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
+    },
+    {
+      "name": "postify",
+      "description": "Draft, schedule and publish social media posts to your connected channels, and read post analytics, from your Postify calendar.",
+      "category": "productivity",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DevinoSolutions/mcp-servers.git",
+        "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+        "path": "postify"
+      },
+      "homepage": "https://usepostify.com/developers",
+      "keywords": ["postify", "postify mcp"],
+      "domains": ["usepostify.com", "app.usepostify.com"],
+      "author": {
+        "name": "Devino Solutions",
+        "email": "support@devino.ca",
+        "url": "https://devino.ca"
+      }
     }
   ]
 }

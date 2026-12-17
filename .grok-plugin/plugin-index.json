@@ -114,6 +114,32 @@
         ]
       }
     },
+    "caly": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "caly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "booking-meetings",
+            "description": "Books a meeting in Caly on one of the user's event types: finds a free slot, collects the attendee's details and the ev…"
+          },
+          {
+            "name": "finding-meeting-times",
+            "description": "Finds open times to meet in Caly: lists the user's event types, reads their working-hours schedules, and returns the fr…"
+          },
+          {
+            "name": "managing-bookings",
+            "description": "Reviews and changes the user's Caly bookings: lists upcoming, past, cancelled or unconfirmed meetings, looks one up by…"
+          }
+        ]
+      }
+    },
     "chrome-devtools": {
       "sha": "0193452ff4dbc8c8334c2d18e58bb4d3464b467f",
       "version": "1.16.0",
@@ -650,6 +676,36 @@
         ]
       }
     },
+    "getitdone": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "getitdone",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "capturing-tasks",
+            "description": "Creates, updates, links, completes, and archives GetItDone tasks, showing extracted tasks before creating them and aski…"
+          },
+          {
+            "name": "investigating-tasks",
+            "description": "Explains a single GetItDone task in full: its content, status, dependencies, attachments, and what an attached video or…"
+          },
+          {
+            "name": "reviewing-workload",
+            "description": "Summarizes what is on the user's plate in GetItDone: tasks due, in progress, in review, and blocked, per workspace or p…"
+          },
+          {
+            "name": "searching-getitdone-api-docs",
+            "description": "Answers questions about the GetItDone developer API from its own documentation. Use when the user asks 'what does the 4…"
+          }
+        ]
+      }
+    },
     "helena": {
       "sha": "9b71516e006144d323f138f1785f55123ec51931",
       "version": "1.0.0",
@@ -891,6 +947,32 @@
         ]
       }
     },
+    "notifly": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "notifly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "checking-notification-delivery",
+            "description": "Finds out whether and how a Notifly notification reached a subscriber across email, SMS, push, chat, and in-app channel…"
+          },
+          {
+            "name": "reviewing-notification-workflows",
+            "description": "Reviews a Notifly environment's notification setup: workflows with their steps and channels, topics, and recent deliver…"
+          },
+          {
+            "name": "sending-notifications",
+            "description": "Sends a Notifly workflow to a subscriber or topic through the two-step confirmation contract and verifies it in the act…"
+          }
+        ]
+      }
+    },
     "octen": {
       "sha": "6210e412232ac96c59872d37711d23015e5f5358",
       "version": "1.2.0",
@@ -954,6 +1036,32 @@
           {
             "name": "security-design-review",
             "description": "Start one Pi Security design review from a supported Confluence or Notion URL or inline Markdown after tenant verificat…"
+          }
+        ]
+      }
+    },
+    "postify": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "postify",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "drafting-social-posts",
+            "description": "Writes a platform-ready social media post and saves it as a Postify draft for a connected LinkedIn, X (Twitter), Instag…"
+          },
+          {
+            "name": "managing-content-calendar",
+            "description": "Reviews and reorganizes the social media content calendar in Postify: lists scheduled, draft, published, and failed pos…"
+          },
+          {
+            "name": "reviewing-social-performance",
+            "description": "Reports how social posts performed in Postify: posts delivered, delivery rate, failures, per-channel stats, and the bes…"
           }
         ]
       }
@@ -1212,6 +1320,36 @@
         ]
       }
     },
+    "sendly": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "sendly",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "building-onboarding-workflows",
+            "description": "Builds, reviews, and troubleshoots Sendly workflow automations such as welcome, drip, and onboarding email series; new…"
+          },
+          {
+            "name": "checking-email-deliverability",
+            "description": "Diagnoses why Sendly mail is not landing and fixes the sending setup: domain health, DKIM, SPF, and DMARC records, send…"
+          },
+          {
+            "name": "reviewing-email-performance",
+            "description": "Reports how the user's Sendly email performed: sends, opens, bounces, campaign stats, a single email's history, and how…"
+          },
+          {
+            "name": "sending-email-campaigns",
+            "description": "Picks an audience, drafts a Sendly email campaign, sends a test, and sends the campaign only after the user confirms th…"
+          }
+        ]
+      }
+    },
     "sentry": {
       "sha": "fb4919a1af494e86429d44b1310e2f762f52e80d",
       "version": "1.4.8",
@@ -1368,6 +1506,36 @@
           {
             "name": "supabase-postgres-best-practices",
             "description": "Postgres best practices maintained by Supabase, for Postgres running anywhere. Load this skill BEFORE writing or changi…"
+          }
+        ]
+      }
+    },
+    "superbooks": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "superbooks",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "chasing-unpaid-invoices",
+            "description": "Reviews money owed to the business in SuperBooks: unpaid and overdue invoices, who owes the most, the total outstanding…"
+          },
+          {
+            "name": "cleaning-up-bookkeeping",
+            "description": "Tidies up SuperBooks transactions and receipts: categorizes or recategorizes transactions, fixes a transaction's catego…"
+          },
+          {
+            "name": "drafting-invoices",
+            "description": "Drafts a SuperBooks invoice for a customer, optionally from tracked time, creates the customer if needed, and sends it…"
+          },
+          {
+            "name": "reading-financial-reports",
+            "description": "Reports how the business is doing from SuperBooks data: profit and loss, revenue, spending by category, burn rate, runw…"
           }
         ]
       }
@@ -1576,6 +1744,48 @@
           {
             "name": "using-unity",
             "description": "Index of Unity's full library of skills and guides, with every skill's description and file. Make sure to use this skil…"
+          }
+        ]
+      }
+    },
+    "upapi": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "upapi",
+            "description": "http"
+          }
+        ]
+      }
+    },
+    "uptimely": {
+      "sha": "9a3be37356ac16f4133719e9ea74a73adcda85ff",
+      "version": "1.0.0",
+      "components": {
+        "mcpServers": [
+          {
+            "name": "uptimely",
+            "description": "http"
+          }
+        ],
+        "skills": [
+          {
+            "name": "adding-uptime-monitors",
+            "description": "Adds a new uptime monitor to an Uptimely project without duplicating an existing one, and optionally runs a first check…"
+          },
+          {
+            "name": "checking-uptime-status",
+            "description": "Reports the current health and recent history of an Uptimely project: monitor status, open incidents and alerts, uptime…"
+          },
+          {
+            "name": "responding-to-incidents",
+            "description": "Runs incident response in Uptimely one confirmed step at a time: declares incidents, acknowledges or resolves incidents…"
+          },
+          {
+            "name": "writing-postmortems",
+            "description": "Drafts an incident postmortem from Uptimely's real incident timeline, monitor history, and alerts, and saves it on the…"
           }
         ]
       }
